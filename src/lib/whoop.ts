@@ -24,7 +24,7 @@ function clientSecret(): string {
   return process.env.WHOOP_CLIENT_SECRET ?? "";
 }
 export function redirectUri(): string {
-  return process.env.WHOOP_REDIRECT_URI ?? "http://localhost:3000/api/whoop/callback";
+  return process.env.WHOOP_REDIRECT_URI || "http://localhost:3000/api/whoop/callback";
 }
 export function isConfigured(): boolean {
   return Boolean(clientId() && clientSecret());
