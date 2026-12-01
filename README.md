@@ -10,7 +10,7 @@ Built at the Tri-Co Hackathon (Nov 2026). [PLACEMENT, e.g. 2nd place].
 - **Harlan**: front end. React UI in the Next.js app.
 - **Griffy**: presentation, strategy, and demo video.
 
-<!-- TODO: add a screenshot or GIF, e.g. ![Hackro Today screen](docs/screenshot.png) -->
+<img src="docs/demo.gif" alt="Hackro demo: building a day plan from the Dining Center menu, logging breakfast, and marking lunch as a flex meal" width="360">
 
 ## How it works
 
