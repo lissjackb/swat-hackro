@@ -2,7 +2,7 @@
 
 A web app that plans a Swarthmore student's dining hall meals from the day's real menu and their macro goals, then tracks what they ate.
 
-Built at the Tri-Co Hackathon (Nov 2026). [PLACEMENT, e.g. 2nd place].
+Built at the Tri-Co Hackathon (Nov 2026).
 
 ## Team
 
