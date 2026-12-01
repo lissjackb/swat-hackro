@@ -50,7 +50,7 @@ async function main() {
   const enriched = await db.menuItem.findMany({ where: { calories: { gt: 0 } } });
   if (enriched.length === 0) {
     console.warn(
-      "No enriched menu items (all macros 0) — run the scraper + /api/nutrition first. Skipping log history.",
+      "No enriched menu items (all macros 0), so no week history to seed. The planner uses its built-in demo menus. Skipping log history.",
     );
   } else {
     // A realistic day: up to 2 items from each meal.
